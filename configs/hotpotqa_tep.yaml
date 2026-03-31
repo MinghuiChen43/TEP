@@ -1,0 +1,18 @@
+run_name: test
+dataset: hotpotqa
+workflow_name: hotpotqa
+num_repeat: 3
+split: test
+train_size: 1000
+dev_size: 250
+test_size: 100
+seed: 1
+subset: distractor
+
+system_state_dict_path: null # Specify the optimized system state dict path if available
+output_dir: outputs/eval
+
+# Optional
+dotenv_path: .env
+max_sample_workers: 4
+max_eval_workers: 4

@@ -1,0 +1,18 @@
+run_name: test
+dataset: pubmed
+workflow_name: pubmed
+num_repeat: 3
+split: test
+train_size: 500
+seed: 42
+data_path: data/pubmed/
+train_file: combined_PubMedQA_train.jsonl
+test_file: combined_PubMedQA_test.jsonl
+
+system_state_dict_path: null # Specify the optimized system state dict path if available
+output_dir: outputs/eval
+
+# Optional
+dotenv_path: .env
+max_sample_workers: 4
+max_eval_workers: 4

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tep"
+version = "0.1.0"
+description = "Textual Equilibrium Propagation package for four benchmark datasets."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "TEP Maintainers" }
+]
+dependencies = [
+  "pyyaml",
+  "python-dotenv",
+  "tqdm",
+  "numpy<2",
+  "pandas",
+  "datasets",
+  "litellm",
+  "openai>=1.23.6",
+  "requests",
+  "tenacity>=8.2.3",
+  "platformdirs>=3.11.0",
+  "diskcache>=5.6.3",
+  "httpx",
+]
+
+[project.scripts]
+tep-train = "tep.cli.train:main"
+tep-evaluate = "tep.cli.evaluate:main"
+tep-run-main-results = "tep.cli.run_main_results:main"
+tep-build-split-manifest = "tep.cli.build_split_manifest:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

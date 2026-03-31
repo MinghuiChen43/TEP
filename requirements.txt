@@ -1,0 +1,22 @@
+# Core evaluation deps
+pyyaml
+python-dotenv
+tqdm
+numpy<2
+pandas
+datasets
+
+# LLM access (OpenRouter via LiteLLM)
+litellm
+openai>=1.23.6
+requests
+
+# TextGrad runtime deps (vendored under `src/tep/vendor/textgrad`)
+tenacity>=8.2.3
+platformdirs>=3.11.0
+diskcache>=5.6.3
+httpx
+
+# Optional / external (install separately)
+# - STARK-PRIME: requires `stark_qa` (from https://github.com/snap-stanford/stark)
+# - BigCodeBench eval: requires `bigcodebench` (see BigCodeBench repo for install)

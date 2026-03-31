@@ -1,0 +1,27 @@
+run_name: test
+dataset: stark
+workflow_name: stark
+num_repeat: 3
+split: test
+
+seed: 42
+root: examples/data/stark
+train_size: 495
+val_size: 51
+test_size: 96
+n_candidates: 5
+info_char_limit: 1024
+
+candidate_mode: vss
+emb_model: text-embedding-ada-002
+emb_dir: examples/data/stark/emb
+vss_topk: 5
+vss_device: cpu
+
+system_state_dict_path: null # Specify the optimized system state dict path if available
+output_dir: outputs/eval
+
+# Optional
+dotenv_path: .env
+max_sample_workers: 4
+max_eval_workers: 4

@@ -1,0 +1,21 @@
+run_name: test
+dataset: bigcodebench
+workflow_name: bigcodebench
+num_repeat: 3
+split: test
+
+# BigCodeBench-specific dataset partition recipe. This is separate from `split: test`.
+dataset_split_mode: test
+base_train_pool_size: 1000
+train_size: 500
+val_size: 25
+test_size: 70
+seed: 42
+
+system_state_dict_path: null
+output_dir: outputs/eval
+
+# Optional
+dotenv_path: .env
+max_sample_workers: 4
+max_eval_workers: 4
