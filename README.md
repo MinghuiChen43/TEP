@@ -85,12 +85,6 @@ tep-evaluate configs/hotpotqa_tep.yaml \
   --workflow_name hotpotqa
 ```
 
-Run the main four-benchmark suite:
-
-```bash
-tep-run-main-results --python_bin "$(which python)"
-```
-
 If you prefer direct Python invocation, the same entrypoints are available under `src/tep/cli/`.
 
 ## Repository Structure

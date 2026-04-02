@@ -31,7 +31,6 @@ dependencies = [
 [project.scripts]
 tep-train = "tep.cli.train:main"
 tep-evaluate = "tep.cli.evaluate:main"
-tep-run-main-results = "tep.cli.run_main_results:main"
 tep-build-split-manifest = "tep.cli.build_split_manifest:main"
 
 [tool.setuptools]
